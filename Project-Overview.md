@@ -6,7 +6,7 @@ This project will include the following features:
 - OTA updates
 - Secure boot
 
-![block-diagram](https://github.com/danielpardo716/final-project-danielpardo716/docs/block-diagram.png)
+![block-diagram](https://github.com/danielpardo716/final-project-danielpardo716/blob/main/docs/block-diagram.png)
 
 # Target Build System
 This project will use the Yocto build system.

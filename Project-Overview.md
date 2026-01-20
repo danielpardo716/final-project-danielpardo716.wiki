@@ -6,7 +6,7 @@ This project will include the following features:
 - OTA updates
 - Secure boot
 
-TODO: Include at least one block diagram showing all hardware components and interactions.
+![block-diagram](https://github.com/danielpardo716/final-project-danielpardo716/docs/block-diagram.png)
 
 # Target Build System
 This project will use the Yocto build system.
@@ -41,4 +41,4 @@ I will leverage the following wiki pages:
 The source code will be organized in a mono repo at [final-project-danielpardo716](https://github.com/danielpardo716/final-project-danielpardo716).
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+See [Wiki/Schedule](https://github.com/danielpardo716/final-project-danielpardo716/wiki/Schedule)

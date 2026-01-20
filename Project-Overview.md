@@ -1,11 +1,10 @@
 # Overview
-
-TBD: Add your project overview, including goals and motivation. 
-
-The goal of this project is to implement an IoT sensor node with the following features:
-- Custom sensor driver
-- OTA updates
+The goal of this project is to implement an IoT temperature sensor node to learn more about industry-standard IoT practices.
+This project will include the following features:
+- Custom temperature sensor and LED drivers
 - MQTT publishing
+- OTA updates
+- Secure boot
 
 TODO: Include at least one block diagram showing all hardware components and interactions.
 
@@ -13,29 +12,33 @@ TODO: Include at least one block diagram showing all hardware components and int
 This project will use the Yocto build system.
 
 # Hardware Platform
-This project will be targeted towards Raspberry Pi 4.
+This project will be targeted towards Raspberry Pi Zero W.
 Additional testing will occur on a QEMU target before flashing to hardware.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+The following open-source projects and Yocto layers will be used:
+- meta-oe
+- meta-raspberrypi
+- meta-security
+- meta-secureboot
+- SWUpdater
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+I plan to use aesdchar and its associated scripts as a starting point for the device drivers.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+I plan to implement some new concepts not yet covered in the course, including a secure bootloader, OTA updates, and MQTT.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+I will leverage the following wiki pages:
+- [Build-basic-YOCTO-image-for-RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
+- [GPIO-Kernel-Driver-on-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto)
+- [Enabling-SPI-on-Raspberry-Pi-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto)
+- [MQTT-Using-Mosquitto-on-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/MQTT-Using-Mosquitto-on-Yocto)
+- [WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image)
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+The source code will be organized in a mono repo at [final-project-danielpardo716](https://github.com/danielpardo716/final-project-danielpardo716).
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.

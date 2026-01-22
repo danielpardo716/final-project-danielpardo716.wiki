@@ -32,7 +32,7 @@ I plan to implement some new concepts not yet covered in the course, including a
 # Shared Material
 I will leverage the following wiki pages:
 - [Build-basic-YOCTO-image-for-RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
-- [GPIO-Kernel-Driver-on-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto)
+- [Using libgpiod to access GPIO](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Using-libgpiod-to-access-GPIO)
 - [Enabling-SPI-on-Raspberry-Pi-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto)
 - [MQTT-Using-Mosquitto-on-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/MQTT-Using-Mosquitto-on-Yocto)
 - [WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image)

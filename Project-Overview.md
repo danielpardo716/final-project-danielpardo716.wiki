@@ -9,7 +9,7 @@ This project will include the following features:
 ![block-diagram](https://github.com/danielpardo716/final-project-danielpardo716/blob/main/docs/block-diagram.png)
 
 # Target Build System
-This project will use the Yocto build system.
+This project will use the Buildroot build system.
 
 # Hardware Platform
 This project will be targeted towards Raspberry Pi Zero W.
@@ -30,12 +30,13 @@ I plan to use aesdchar and its associated scripts as a starting point for the de
 I plan to implement some new concepts not yet covered in the course, including a secure bootloader, OTA updates, and MQTT.
 
 # Shared Material
-I will leverage the following wiki pages:
-- [Build-basic-YOCTO-image-for-RaspberryPi](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi)
-- [Using libgpiod to access GPIO](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Using-libgpiod-to-access-GPIO)
-- [Enabling-SPI-on-Raspberry-Pi-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto)
-- [MQTT-Using-Mosquitto-on-Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/MQTT-Using-Mosquitto-on-Yocto)
-- [WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/WiFi-and-ssh-Configuration-on-RaspberryPi-with-Yocto-Image)
+I will leverage the buildroot-assignments-base hw-rpi branch, as well as the following wiki pages:
+- [Setting up Buildroot for Hardware Builds](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
+- [Raspberry Pi Hardware Support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+- [Custom I2C Kernel Driver Overview](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Custom-I2C-Kernel-Driver-Overview)
+- [Libgpiod as a replacement of WiringPi](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Libgpiod-as-a-replacement-of-WiringPi)
+- [Wifi Configuration](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
+- [Using QEMU to emulate Linux on Raspberry Pi 3](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Using-QEMU-to-emulate-Linux-on-Raspberry-Pi-3)
 
 # Source Code Organization
 The source code will be organized in a mono repo at [final-project-danielpardo716](https://github.com/danielpardo716/final-project-danielpardo716).

@@ -22,6 +22,7 @@ The following open-source projects and Buildroot packages will be used:
 - libgpiod
 - mosquitto
 - SWUpdater
+- [BME280_SensorAPI](https://github.com/boschsensortec/BME280_SensorAPI)
 
 # Previously Discussed Content
 I plan to use aesdchar and its associated scripts as a starting point for the device drivers. I will also use the module_load and module_unload scripts.

@@ -1,7 +1,8 @@
 # Overview
-The goal of this project is to implement an IoT temperature sensor node to learn more about industry-standard IoT practices.
+The goal of this project is to implement an IoT environmental sensor node to learn more about industry-standard IoT practices.
 This project will include the following features:
-- Custom temperature sensor and LED drivers
+- LED control using libgpiod
+- Custom BME280 environmental sensor driver
 - MQTT publishing
 - OTA updates
 - Secure boot
@@ -16,15 +17,14 @@ This project will be targeted towards Raspberry Pi Zero W.
 Additional testing will occur on a QEMU target before flashing to hardware.
 
 # Open Source Projects Used
-The following open-source projects and Yocto layers will be used:
-- meta-oe
-- meta-raspberrypi
-- meta-security
-- meta-secureboot
+The following open-source projects and Buildroot packages will be used:
+- dropbear
+- libgpiod
+- mosquitto
 - SWUpdater
 
 # Previously Discussed Content
-I plan to use aesdchar and its associated scripts as a starting point for the device drivers.
+I plan to use aesdchar and its associated scripts as a starting point for the device drivers. I will also use the module_load and module_unload scripts.
 
 # New Content
 I plan to implement some new concepts not yet covered in the course, including a secure bootloader, OTA updates, and MQTT.

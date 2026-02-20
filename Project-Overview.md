@@ -5,7 +5,6 @@ This project will include the following features:
 - Custom BME280 environmental sensor driver
 - MQTT publishing
 - OTA updates
-- Secure boot
 
 ![block-diagram](https://github.com/danielpardo716/final-project-danielpardo716/blob/main/docs/block-diagram.png)
 
@@ -28,7 +27,7 @@ The following open-source projects and Buildroot packages will be used:
 I plan to use aesdchar and its associated scripts as a starting point for the device drivers. I will also use the module_load and module_unload scripts.
 
 # New Content
-I plan to implement some new concepts not yet covered in the course, including a secure bootloader, OTA updates, and MQTT.
+I plan to implement some new concepts not yet covered in the course, including secure OTA updates and MQTT.
 
 # Shared Material
 I will leverage the buildroot-assignments-base hw-rpi branch, as well as the following wiki pages:

@@ -5,7 +5,7 @@ This page provides an overview, video demo, and reflections on my AESD Final Pro
 Video link: [AESD Embedded Linux Final Project](https://youtu.be/tx9VT0b3hD4)
 
 This video demonstrates
-1. Setup of repository and key components.
+1. LED handling using libgpiod.
 2. BME280 sensor driver performing reads.
 3. MQTT daemons interacting with an external broker.
 

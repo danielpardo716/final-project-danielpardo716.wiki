@@ -2,7 +2,7 @@
 This page provides an overview, video demo, and reflections on my AESD Final Project.
 
 # Video Outline
-TODO: Video link
+Video link: [AESD Embedded Linux Final Project](https://youtu.be/tx9VT0b3hD4)
 
 This video demonstrates
 1. Setup of repository and key components.

@@ -1,10 +1,9 @@
 # Overview
 The goal of this project is to implement an IoT environmental sensor node to learn more about industry-standard IoT practices.
 This project will include the following features:
-- LED control using libgpiod
-- Custom BME280 environmental sensor driver
-- MQTT publishing
-- OTA updates
+- LED control using libgpiod.
+- Custom BME280 environmental sensor driver with device tree integration.
+- TLS-secured MQTT publishing and subscribing to an external broker.
 
 ![block-diagram](https://github.com/danielpardo716/final-project-danielpardo716/blob/main/docs/block-diagram.png)
 
@@ -13,21 +12,20 @@ This project will use the Buildroot build system.
 
 # Hardware Platform
 This project will be targeted towards Raspberry Pi Zero W.
-Additional testing will occur on a QEMU target before flashing to hardware.
 
 # Open Source Projects Used
 The following open-source projects and Buildroot packages will be used:
-- dropbear
-- libgpiod
-- mosquitto
-- SWUpdater
+- [dropbear](https://github.com/mkj/dropbear)
+- [libgpiod](https://github.com/brgl/libgpiod)
 - [BME280_SensorAPI](https://github.com/boschsensortec/BME280_SensorAPI)
+- [Mosquitto](https://mosquitto.org/)
+- [OpenSSL](https://openssl-library.org/)
 
 # Previously Discussed Content
 I plan to use aesdchar and its associated scripts as a starting point for the device drivers. I will also use the module_load and module_unload scripts.
 
 # New Content
-I plan to implement some new concepts not yet covered in the course, including secure OTA updates and MQTT.
+I plan to implement some new concepts not yet covered in the course, including MQTT and cryptography.
 
 # Shared Material
 I will leverage the buildroot-assignments-base hw-rpi branch, as well as the following wiki pages:
@@ -36,7 +34,7 @@ I will leverage the buildroot-assignments-base hw-rpi branch, as well as the fol
 - [Custom I2C Kernel Driver Overview](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Custom-I2C-Kernel-Driver-Overview)
 - [Libgpiod as a replacement of WiringPi](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Libgpiod-as-a-replacement-of-WiringPi)
 - [Wifi Configuration](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Wifi-Configuration)
-- [Using QEMU to emulate Linux on Raspberry Pi 3](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Using-QEMU-to-emulate-Linux-on-Raspberry-Pi-3)
+- [MQTT Using Mosquitto on Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/MQTT-Using-Mosquitto-on-Yocto)
 
 # Source Code Organization
 The source code will be organized in a mono repo at [final-project-danielpardo716](https://github.com/danielpardo716/final-project-danielpardo716).
